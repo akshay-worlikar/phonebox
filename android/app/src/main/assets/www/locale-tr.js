@@ -2,6 +2,13 @@
 window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   "tr": {
     "strings": {
+      "s.hermes.enable": "Hermes Agent widget'ının Hermes'e sormasına izin ver",
+      "s.hermes.hint": "Hermes, seçtiğiniz bir bilgisayarda (API sunucusu) çalışır, asla telefonda çalışmaz. Siz açıp widget'ı ekleyene kadar kapalıdır. Bu bilgisayardaki ajan, bir istemi yalnızca widget'ta ona dokunduğunuzda gönderir; adres ve anahtar bu bilgisayarda kalır. Kendi ağınızın dışında https:// kullanın: http:// anahtarı ve istemlerinizi şifrelemeden gönderir. İstemler ve yanıtlar günlüğe yazılmaz, bir dokunuş asla yeniden denenmez.",
+      "s.hermes.warn": "Hermes her istem için kendi araçlarını (terminal, dosyalar, web) çalıştırır; bu yüzden kabul ettiklerinizle sınırlı bir Hermes profili kullanın.",
+      "s.hermes.key": "API anahtarı",
+      "s.hermes.model": "Model adı",
+      "s.hermes.timeout": "Vazgeç (saniye sonra)",
+      "s.hermes.remove": "Bağlantıyı kaldır",
       "s.llamaswap.title": "llama-swap istatistikleri",
       "s.llamaswap.hint": "Lokal LLM yönlendiricisini bir llama-swap yerleşkesinde gösterir: hangi modellerin yüklendiği, süresiyle birlikte devam eden istekler, bugünün istekleri ve tokenları ve üretim hızı (varsayılan olarak kapalı). Telefona yalnızca sayılar, model adları ve her devam eden isteğin kimliği ve süresi gönderilir — asla istem, istek veya yanıt gönderilmez. Yönlendiricinin sürümü ve son isteğin zamanı da gönderilir.",
       "s.llamaswap.url": "Sunucu adresi (boş = kapalı)",
@@ -563,6 +570,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Ayarlanmadı"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Hermes Agent'ınız için tek dokunuşla istemler (Ayarlar › Genel'de kurulur ve açılır). Her dokunuş bir kez sorar; arka planda hiçbir şey çalışmaz.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "İstemler, satır başına bir tane: 'Düğme etiketi=İstem metni' (istem yalnızca dokunduğunuzda Hermes'e gönderilir)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "MQTT bağlantısının durumu ve son iletinin zamanı, aboneliklerinizin itilmiş değerlere koyduğu değerler ve izin verirseniz bilgisayarda ayarlanan eylemler için düğmeler, anahtarlar ve kaydırıcılar. Broker, abonelikler ve eylemler Ayarlar › Genel › MQTT altında ayarlanır.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Gösterilecek eylemler, kimlikleriyle, virgülle ayrılmış (Ayarlar › Genel › MQTT › Eylemler)",
@@ -1305,6 +1315,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Plex çalma listeleri (hiçbiri işaretli değil = hepsi)"
     },
     "panel": {
+      "The computer is not connected": "Bilgisayar bağlı değil",
+      "Hermes did not answer": "Hermes yanıt vermedi",
+      "Lost the connection to the computer": "Bilgisayarla bağlantı koptu",
+      "Cancelled": "İptal edildi",
+      "Stopped: you left the page": "Durduruldu: sayfadan ayrıldınız",
       "Last message": "Son ileti",
       "Turn on MQTT in Settings › General › MQTT.": "MQTT'yi Ayarlar › Genel › MQTT altında açın.",
       "Tap again to send": "Göndermek için yeniden dokunun",

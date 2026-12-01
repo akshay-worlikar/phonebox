@@ -123,6 +123,7 @@ if (OperatingSystem.IsLinux()) builder.Services.AddHostedService<SessionEnvironm
 builder.Services.AddSingleton<CommandRunner>();
 builder.Services.AddSingleton<ApprovalStore>();
 builder.Services.AddSingleton<HomeAssistant>();
+builder.Services.AddSingleton<HermesClient>();
 builder.Services.AddSingleton<AppConsole>();
 builder.Services.AddSingleton<Dictation>();
 builder.Services.AddSingleton<SpectrumAnalyzer>();
@@ -741,6 +742,19 @@ app.MapGet("/api/ha/states", async (string? ids, HomeAssistant ha) =>
     Results.Json(await ha.StatesAsync((ids ?? "").Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))));
 app.MapPost("/api/ha/toggle/{id}", async (string id, HomeAssistant ha) =>
     await ha.ToggleAsync(id) is { } error ? Results.BadRequest(new { error }) : Results.Ok(new { ok = true }));
+// Hermes (widget): the phone taps a prompt written in the widget and sends its position, never text. Start returns a job;
+// the result request holds up to 12 s and returns the moment Hermes answers, so the phone never polls.
+app.MapPost("/api/hermes/ask/{widgetId}/{index:int}", (string widgetId, int index, HermesClient hermes) =>
+{
+    var (job, error) = hermes.Start(widgetId, index);
+    return Results.Json(new { ok = job is not null, job, error });
+});
+app.MapGet("/api/hermes/result/{job}", async (string job, HermesClient hermes, CancellationToken ct) =>
+    await hermes.WaitAsync(job, ct) is { } r ? Results.Json(new { done = true, ok = r.Ok, text = r.Text, error = r.Error }) : Results.Json(new { done = false }));
+app.MapPost("/api/hermes/cancel/{job}", (string job, HermesClient hermes) => { hermes.Cancel(job); return Results.Ok(new { ok = true }); });
+// Settings › General › Hermes › Test (local only)
+app.MapPost("/api/hermes/test", async (HermesConfig body, HermesClient hermes, CancellationToken ct) =>
+    Results.Json(new { result = await hermes.TestAsync(body, ct) }));
 // Settings › General › Ping & network: the connected adapters to pick from (local only, not on the Wi-Fi list)
 app.MapGet("/api/network/adapters", (ConfigStore cfg) => Results.Json(SystemMonitor.Adapters(cfg.Get().Ping.Adapters)));
 

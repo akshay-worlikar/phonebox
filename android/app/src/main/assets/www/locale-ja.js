@@ -2,6 +2,13 @@
 window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   "ja": {
     "strings": {
+      "s.hermes.enable": "Hermes Agent ウィジェットが Hermes に質問できるようにする",
+      "s.hermes.hint": "Hermes はあなたが選んだコンピューター(その API サーバー)で動作し、スマートフォン上では動作しません。オンにしてウィジェットを追加するまでオフです。このコンピューター上のエージェントは、ウィジェットでタップしたときだけプロンプトを送信します。アドレスとキーはこのコンピューターに残ります。自分のネットワーク外では https:// を使ってください。http:// ではキーとプロンプトが暗号化されずに送られます。プロンプトと回答は記録されず、タップが自動で再試行されることはありません。",
+      "s.hermes.warn": "Hermes はプロンプトごとに独自のツール(ターミナル、ファイル、Web)を実行します。許容できる範囲に制限した Hermes プロファイルを指定してください。",
+      "s.hermes.key": "API キー",
+      "s.hermes.model": "モデル名",
+      "s.hermes.timeout": "あきらめるまで(秒)",
+      "s.hermes.remove": "接続を削除",
       "s.llamaswap.title": "llama-swap ステータス",
       "s.llamaswap.hint": "ローカル LLM ルーターを llama-swap ウィジェットに表示します：ロード済みのモデル、経過時間を付した実行中のリクエスト、本日のリクエスト数とトークン数、生成速度（デフォルトでは無効）。スマートフォンに送信されるのはカウント、モデル名、実行中リクエストの id と経過時間だけで、プロンプト・リクエスト・応答は送信されません。 ルーターのバージョンと最後のリクエストの時刻も送信されます。",
       "s.llamaswap.url": "サーバーアドレス（空欄で無効）",
@@ -1210,6 +1217,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "未設定"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Hermes Agent 用のワンタップのプロンプト(設定 › 全般で設定してオンにします)。タップごとに一度だけ質問し、バックグラウンドでは何も動きません。",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "プロンプト(1 行に 1 つ):「ボタンのラベル=プロンプトの文章」(プロンプトはタップしたときだけ Hermes に送られます)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "MQTT 接続の状態と最後のメッセージの時刻、購読がプッシュ値に入れた値、そして許可すれば、コンピューターで設定したアクションのボタン、トグル、スライダーを表示します。ブローカー、購読、アクションは「設定 › 一般 › MQTT」で設定します。",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "表示するアクション (ID、カンマ区切り。設定 › 一般 › MQTT › アクション)",
@@ -1967,6 +1977,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Plex プレイリスト（未選択 = すべて）"
     },
     "panel": {
+      "The computer is not connected": "コンピューターに接続されていません",
+      "Hermes did not answer": "Hermes から応答がありませんでした",
+      "Lost the connection to the computer": "コンピューターとの接続が失われました",
+      "Cancelled": "キャンセルしました",
+      "Stopped: you left the page": "停止しました:ページを離れました",
       "Last message": "最後のメッセージ",
       "Turn on MQTT in Settings › General › MQTT.": "「設定 › 一般 › MQTT」で MQTT をオンにしてください。",
       "Tap again to send": "もう一度タップして送信",

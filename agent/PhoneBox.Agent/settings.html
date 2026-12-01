@@ -742,6 +742,20 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
         <div class="row"><button class="btn sm" id="haTest" data-i18n="s.test">Test</button><span class="hint" id="haState"></span></div>
       </div>
 
+      <div class="card" data-status="hermes.enabled" data-area="connections" id="hermesCard">
+        <h3>Hermes Agent</h3>
+        <div class="row" style="margin-bottom:8px"><label class="switch"><input type="checkbox" data-bind="hermes.enabled" aria-labelledby="hermesEnabledLabel"><span></span></label> <span id="hermesEnabledLabel" data-i18n="s.hermes.enable">Let the Hermes Agent widget ask Hermes</span></div>
+        <p class="hint" style="margin:0 0 8px" data-i18n="s.hermes.hint">Hermes runs on a computer you choose (its API server), never on the phone. Off until you turn it on and add the widget. The agent on this computer sends a prompt only when you tap it in the widget; the address and key stay on this computer. Use https:// beyond your own network: http:// sends the key and your prompts unencrypted. Prompts and answers are not logged, and a tap is never retried.</p>
+        <p class="hint" style="margin:0 0 12px" data-i18n="s.hermes.warn">Hermes runs its own tools (terminal, files, web) for every prompt, so point this at a Hermes profile limited to what you accept.</p>
+        <div class="grid2">
+          <div class="field"><label for="hermesUrl" data-i18n="s.ha.address">Address</label><input id="hermesUrl" type="text" data-bind="hermes.url" placeholder="http://127.0.0.1:8642" autocomplete="off" spellcheck="false"></div>
+          <div class="field"><label for="hermesKey" data-i18n="s.hermes.key">API key</label><input id="hermesKey" type="password" data-bind="hermes.key" autocomplete="off"></div>
+          <div class="field"><label for="hermesModel" data-i18n="s.hermes.model">Model name</label><input id="hermesModel" type="text" data-bind="hermes.model" placeholder="hermes-agent" autocomplete="off" spellcheck="false"></div>
+          <div class="field"><label for="hermesTimeout" data-i18n="s.hermes.timeout">Give up after (seconds)</label><input id="hermesTimeout" type="number" min="5" max="300" data-bind="hermes.timeoutSeconds"></div>
+        </div>
+        <div class="row"><button class="btn sm" id="hermesTest" data-i18n="s.test">Test</button><button class="btn sm" id="hermesRemove" data-i18n="s.hermes.remove">Remove connection</button><span class="hint" id="hermesState"></span></div>
+      </div>
+
       <div class="card" data-status="mqtt.enabled" data-area="connections" id="mqttCard">
         <h3>MQTT</h3>
         <div class="row" style="margin-bottom:8px"><label class="switch"><input type="checkbox" data-bind="mqtt.enabled" aria-labelledby="mqttEnabledLabel"><span></span></label> <span id="mqttEnabledLabel" data-i18n="s.mqtt.enable">Connect to an MQTT broker</span></div>
@@ -3115,6 +3129,23 @@ $('haTest').onclick = async () => {
     $('haState').textContent = r.result;
   } catch (_) { $('haState').textContent = 'Could not check'; }
 };
+$('hermesTest').onclick = async () => {
+  $('hermesState').textContent = 'checking…';
+  try {
+    const r = await (await fetch('/api/hermes/test', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(cfg.hermes || {}) })).json();
+    $('hermesState').textContent = r.result === 'ok' ? 'Connected. Hermes answered; no prompt was sent.' : r.result;
+  } catch (_) { $('hermesState').textContent = 'Could not check'; }
+};
+// forgets the address and the key on the page; Save makes it final
+$('hermesRemove').onclick = () => {
+  cfg.hermes = { enabled: false, url: null, key: null, model: 'hermes-agent', timeoutSeconds: 60 };
+  for (const el of document.querySelectorAll('#hermesCard [data-bind]')) {
+    const v = el.dataset.bind.split('.').reduce((o, k) => o?.[k], cfg);
+    if (el.type === 'checkbox') el.checked = !!v; else el.value = v ?? '';
+    el.dispatchEvent(new Event('change', { bubbles: true })); // the page's own change tracking marks the settings unsaved
+  }
+  $('hermesState').textContent = 'Removed. Press Save to keep this.';
+};
 // MQTT: the password is write-only. The page never gets it back, only "passwordSet"; typing one replaces it, and a save
 // without one keeps the stored one. "Remove" sends an empty one.
 function renderMqtt() {
@@ -3658,7 +3689,7 @@ const RULE_PRESETS = [
 let activeRules = [];
 
 function renderRules() {
-  cfg.rules ??= []; cfg.calendars ??= []; cfg.feeds ??= []; cfg.cameras ??= { ffmpeg: '', sources: [] }; cfg.photos ??= { source: 'folder', folder: '', subfolders: true, immichUrl: '', immichKey: '', immichAlbum: '', immichAlbumName: '' }; cfg.console ??= { profiles: [] }; cfg.phones ??= []; cfg.homeAssistant ??= {}; cfg.mqtt ??= { enabled: false, port: 1883, transport: 'tcp', webSocketPath: '/mqtt', keepAliveSec: 60, cleanSession: true, subscriptions: [], actions: [] }; cfg.obs ??= { enabled: false, url: 'ws://127.0.0.1:4455' }; cfg.phoneMic ??= { enabled: false, source: 'mic-camcorder', endpoint: 'CABLE Input', latencyMs: 50, maxBufferMs: 150, gain: 1, serverPath: null, startMuted: false }; cfg.discord ??= { enabled: false }; cfg.steam ??= { enabled: false };
+  cfg.rules ??= []; cfg.calendars ??= []; cfg.feeds ??= []; cfg.cameras ??= { ffmpeg: '', sources: [] }; cfg.photos ??= { source: 'folder', folder: '', subfolders: true, immichUrl: '', immichKey: '', immichAlbum: '', immichAlbumName: '' }; cfg.console ??= { profiles: [] }; cfg.phones ??= []; cfg.homeAssistant ??= {}; cfg.hermes ??= { enabled: false, url: null, key: null, model: 'hermes-agent', timeoutSeconds: 60 }; cfg.mqtt ??= { enabled: false, port: 1883, transport: 'tcp', webSocketPath: '/mqtt', keepAliveSec: 60, cleanSession: true, subscriptions: [], actions: [] }; cfg.obs ??= { enabled: false, url: 'ws://127.0.0.1:4455' }; cfg.phoneMic ??= { enabled: false, source: 'mic-camcorder', endpoint: 'CABLE Input', latencyMs: 50, maxBufferMs: 150, gain: 1, serverPath: null, startMuted: false }; cfg.discord ??= { enabled: false }; cfg.steam ??= { enabled: false };
   $('rulePresets').replaceChildren(...RULE_PRESETS.map(([label, make]) => h('button', { class: 'btn', onclick: () => {
     cfg.rules.push({ id: '', enabled: true, ...make() });
     renderRules(); changed();

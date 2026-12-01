@@ -1070,6 +1070,16 @@
       if (!allows(await config(), isObs)) return json({ error: "controlling OBS is turned off in the widget's settings" }, 400);
       return obsAct(path.slice(9), q.get('scene')) ? json({ ok: true }) : json({ error: 'unknown action' }, 400);
     }
+    // Hermes widget: a made-up answer after a moment; the counters let the UI tests check that nothing is requested until a tap
+    if (path.startsWith('/api/hermes/')) {
+      const c = window.__hermesDemo = window.__hermesDemo || { asks: 0, results: 0, cancels: 0 };
+      if (path.startsWith('/api/hermes/ask/') && method === 'POST') {
+        c.asks++;
+        return json(path.endsWith('/1') ? { ok: false, job: null, error: 'Hermes is turned off in Settings › General' } : { ok: true, job: 'demo-job', error: null });
+      }
+      if (path.startsWith('/api/hermes/result/')) { c.results++; await new Promise((r) => setTimeout(r, 400)); return json({ done: true, ok: true, text: 'All quiet: demo answer.', error: null }); }
+      if (path.startsWith('/api/hermes/cancel/') && method === 'POST') { c.cancels++; return json({ ok: true }); }
+    }
     if (path === '/api/ha/entities') return json({ configured: true, error: null, entities: Object.keys(ha).sort().map((id) => ({ id, name: ha[id].name, switchable: /^(light|switch|lock|scene)\./.test(id) })) });
     if (path === '/api/ha/dashboards') return json({ configured: true, error: null, phoneUrl: (await config()).homeAssistant?.url || 'http://192.168.1.10:8123', views: [
       { path: 'lovelace/0', name: 'Overview › Home' }, { path: 'desk-panel/home', name: 'Desk panel › Home' }, { path: 'desk-panel/climate', name: 'Desk panel › Climate' }] });

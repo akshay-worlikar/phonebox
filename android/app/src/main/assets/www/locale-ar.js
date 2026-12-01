@@ -2,6 +2,13 @@
 window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   "ar": {
     "strings": {
+      "s.hermes.enable": "السماح لأداة Hermes Agent بسؤال Hermes",
+      "s.hermes.hint": "يعمل Hermes على حاسوب تختاره (خادم API الخاص به)، ولا يعمل أبدًا على الهاتف. يبقى متوقفًا حتى تشغّله وتضيف الأداة. لا يرسل الوكيل على هذا الحاسوب أي موجّه إلا عندما تنقر عليه في الأداة؛ ويبقى العنوان والمفتاح على هذا الحاسوب. خارج شبكتك استخدم https://: فبروتوكول http:// يرسل المفتاح والموجّهات دون تشفير. لا تُسجَّل الموجّهات ولا الإجابات، ولا تُعاد محاولة أي نقرة.",
+      "s.hermes.warn": "يشغّل Hermes أدواته الخاصة (الطرفية والملفات والويب) مع كل موجّه، لذا وجّه الأداة إلى ملف تعريف Hermes مقيّد بما تقبله.",
+      "s.hermes.key": "مفتاح API",
+      "s.hermes.model": "اسم النموذج",
+      "s.hermes.timeout": "الاستسلام بعد (ثوانٍ)",
+      "s.hermes.remove": "إزالة الاتصال",
       "s.llamaswap.title": "إحصاءات llama-swap",
       "s.llamaswap.hint": "يعرض موجِّه LLM المحلي في ودجة llama-swap: أي النماذج محمَّلة، والطلبات الجارية مع مضيها، وطلبات اليوم مع الرموز، وسرعة التوليد (معطَّل افتراضيًا). لا يُرسَل إلى الهاتف إلا العدّادات وأسماء النماذج وهوية كل طلب جارٍ وزمانه — لا المطالبات ولا الطلبات ولا الردود قطّ. تُرسل أيضًا نسخة الموجّه ووقت آخر طلب.",
       "s.llamaswap.url": "عنوان الخادم (فارغ = إيقاف)",
@@ -1210,6 +1217,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "غير محدد"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "موجّهات بنقرة واحدة لـ Hermes Agent لديك (تُضبط وتُفعَّل في الإعدادات › عام). كل نقرة تسأل مرة واحدة؛ ولا يعمل شيء في الخلفية.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "الموجّهات، واحد في كل سطر: «تسمية الزر=نص الموجّه» (يُرسل الموجّه إلى Hermes فقط عندما تنقر عليه)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "حالة اتصال MQTT ووقت آخر رسالة، والقيم التي تضعها اشتراكاتك في القيم المدفوعة، وإن سمحت، أزرار ومفاتيح تبديل ومنزلقات للإجراءات المضبوطة على الكمبيوتر. يُضبط الوسيط والاشتراكات والإجراءات في الإعدادات › عام › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "الإجراءات المعروضة، بمعرّفاتها، مفصولة بفواصل (الإعدادات › عام › MQTT › الإجراءات)",
@@ -2003,6 +2013,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "قوائم تشغيل Plex (دون تحديد = الكل)"
     },
     "panel": {
+      "The computer is not connected": "الحاسوب غير متصل",
+      "Hermes did not answer": "لم يردّ Hermes",
+      "Lost the connection to the computer": "فُقد الاتصال بالحاسوب",
+      "Cancelled": "أُلغي",
+      "Stopped: you left the page": "تم الإيقاف: غادرت الصفحة",
       "Last message": "آخر رسالة",
       "Turn on MQTT in Settings › General › MQTT.": "شغّل MQTT من الإعدادات › عام › MQTT.",
       "Tap again to send": "انقر مرة أخرى للإرسال",

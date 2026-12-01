@@ -2,6 +2,13 @@
 window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   "id": {
     "strings": {
+      "s.hermes.enable": "Izinkan widget Hermes Agent bertanya ke Hermes",
+      "s.hermes.hint": "Hermes berjalan di komputer pilihan Anda (server API-nya), tidak pernah di ponsel. Nonaktif sampai Anda mengaktifkannya dan menambahkan widget. Agen di komputer ini hanya mengirim prompt saat Anda mengetuknya di widget; alamat dan kunci tetap di komputer ini. Di luar jaringan Anda sendiri gunakan https://: http:// mengirim kunci dan prompt tanpa enkripsi. Prompt dan jawaban tidak dicatat, dan satu ketukan tidak pernah diulang.",
+      "s.hermes.warn": "Hermes menjalankan alatnya sendiri (terminal, berkas, web) untuk setiap prompt, jadi arahkan ke profil Hermes yang dibatasi sesuai yang Anda terima.",
+      "s.hermes.key": "Kunci API",
+      "s.hermes.model": "Nama model",
+      "s.hermes.timeout": "Menyerah setelah (detik)",
+      "s.hermes.remove": "Hapus koneksi",
       "s.llamaswap.title": "Statistik llama-swap",
       "s.llamaswap.hint": "Tampilkan router LLM lokal di widget llama-swap: model mana yang dimuat, permintaan yang berjalan beserta waktunya, permintaan dan token hari ini, serta kecepatan generasi (nonaktif secara bawaan). Hanya penghitung, nama model, serta id dan waktu berjalan setiap permintaan yang berjalan yang dikirim ke ponsel — tidak pernah prompt, permintaan, atau respons. Versi router dan waktu permintaan terakhir juga dikirim.",
       "s.llamaswap.url": "Alamat server (kosong = nonaktif)",
@@ -1210,6 +1217,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Belum diatur"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Prompt sekali ketuk untuk Hermes Agent Anda (diatur dan diaktifkan di Pengaturan › Umum). Setiap ketukan bertanya sekali; tidak ada yang berjalan di latar belakang.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Prompt, satu per baris: 'Label tombol=Teks prompt' (prompt hanya dikirim ke Hermes saat Anda mengetuknya)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "Status koneksi MQTT dan waktu pesan terakhirnya, nilai yang dimasukkan langganan Anda ke nilai yang didorong, dan, jika Anda izinkan, tombol, sakelar, dan penggeser untuk tindakan yang diatur di komputer. Broker, langganan, dan tindakan diatur di Pengaturan › Umum › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Tindakan yang ditampilkan, menurut ID, dipisahkan koma (Pengaturan › Umum › MQTT › Tindakan)",
@@ -1967,6 +1977,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Daftar putar Plex (tidak ada yang dicentang = semua)"
     },
     "panel": {
+      "The computer is not connected": "Komputer tidak terhubung",
+      "Hermes did not answer": "Hermes tidak menjawab",
+      "Lost the connection to the computer": "Koneksi ke komputer terputus",
+      "Cancelled": "Dibatalkan",
+      "Stopped: you left the page": "Dihentikan: Anda meninggalkan halaman",
       "Last message": "Pesan terakhir",
       "Turn on MQTT in Settings › General › MQTT.": "Aktifkan MQTT di Pengaturan › Umum › MQTT.",
       "Tap again to send": "Ketuk lagi untuk mengirim",

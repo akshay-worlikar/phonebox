@@ -2,6 +2,13 @@
 window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   "hi": {
     "strings": {
+      "s.hermes.enable": "Hermes Agent विजेट को Hermes से पूछने दें",
+      "s.hermes.hint": "Hermes आपके चुने हुए कंप्यूटर पर (उसका API सर्वर) चलता है, फ़ोन पर कभी नहीं। जब तक आप इसे चालू करके विजेट नहीं जोड़ते, यह बंद रहता है। इस कंप्यूटर का एजेंट प्रॉम्प्ट तभी भेजता है जब आप विजेट में उस पर टैप करते हैं; पता और कुंजी इसी कंप्यूटर पर रहते हैं। अपने नेटवर्क के बाहर https:// इस्तेमाल करें: http:// कुंजी और आपके प्रॉम्प्ट बिना एन्क्रिप्शन के भेजता है। प्रॉम्प्ट और उत्तर लॉग नहीं किए जाते, और एक टैप को कभी दोबारा नहीं आज़माया जाता।",
+      "s.hermes.warn": "Hermes हर प्रॉम्प्ट के लिए अपने टूल (टर्मिनल, फ़ाइलें, वेब) चलाता है, इसलिए ऐसी Hermes प्रोफ़ाइल चुनें जो आपकी स्वीकार्य सीमा तक सीमित हो।",
+      "s.hermes.key": "API कुंजी",
+      "s.hermes.model": "मॉडल का नाम",
+      "s.hermes.timeout": "इतने समय बाद छोड़ दें (सेकंड)",
+      "s.hermes.remove": "कनेक्शन हटाएँ",
       "s.llamaswap.title": "llama-swap आँकड़े",
       "s.llamaswap.hint": "स्थानीय LLM रूटर को एक llama-swap विजेट पर दिखाएँ: कौन से मॉडल लोड हैं, अपनी अवधि के साथ चल रहे अनुरोध, आज के अनुरोध और टोकन, और जनरेशन गति (डिफ़ॉल्ट में बंद)। फ़ोन पर केवल काउंटर, मॉडल नाम और हर चलते अनुरोध का id और समय भेजे जाते हैं — कभी प्रॉम्प्ट, अनुरोध या उत्तर नहीं। राउटर का संस्करण और अंतिम अनुरोध का समय भी भेजा जाता है।",
       "s.llamaswap.url": "सर्वर पता (खाली = बंद)",
@@ -1210,6 +1217,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "सेट नहीं"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "आपके Hermes Agent के लिए एक-टैप प्रॉम्प्ट (सेटिंग › सामान्य में सेट और चालू करें)। हर टैप एक बार पूछता है; बैकग्राउंड में कुछ नहीं चलता।",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "प्रॉम्प्ट, हर पंक्ति में एक: 'बटन का लेबल=प्रॉम्प्ट का पाठ' (प्रॉम्प्ट केवल आपके टैप करने पर Hermes को भेजा जाता है)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "MQTT कनेक्शन की स्थिति और उसके आख़िरी संदेश का समय, वे मान जो आपके सब्सक्रिप्शन पुश किए गए मानों में रखते हैं, और अनुमति देने पर कंप्यूटर पर सेट की गई क्रियाओं के लिए बटन, टॉगल और स्लाइडर। ब्रोकर, सब्सक्रिप्शन और क्रियाएँ सेटिंग्स › सामान्य › MQTT में सेट होती हैं।",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "दिखाने के लिए क्रियाएँ, उनकी ID से, कॉमा से अलग (सेटिंग्स › सामान्य › MQTT › क्रियाएँ)",
@@ -1967,6 +1977,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Plex प्लेलिस्ट (कोई चयनित नहीं = सभी)"
     },
     "panel": {
+      "The computer is not connected": "कंप्यूटर कनेक्ट नहीं है",
+      "Hermes did not answer": "Hermes ने उत्तर नहीं दिया",
+      "Lost the connection to the computer": "कंप्यूटर से कनेक्शन टूट गया",
+      "Cancelled": "रद्द किया गया",
+      "Stopped: you left the page": "रोका गया: आपने पेज छोड़ दिया",
       "Last message": "आख़िरी संदेश",
       "Turn on MQTT in Settings › General › MQTT.": "सेटिंग्स › सामान्य › MQTT में MQTT चालू करें।",
       "Tap again to send": "भेजने के लिए फिर टैप करें",

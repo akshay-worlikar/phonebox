@@ -71,6 +71,7 @@ public sealed class AgentConfig
     public CameraConfig Cameras { get; set; } = new();
     /// <summary>Home Assistant address and long-lived access token (the token never goes to the phone).</summary>
     public HomeAssistantConfig HomeAssistant { get; set; } = new();
+    public HermesConfig Hermes { get; set; } = new();
     /// <summary>OBS Studio's WebSocket server (obs-websocket 5).</summary>
     public ObsConfig Obs { get; set; } = new();
     /// <summary>Discord desktop app (local IPC): the developer application's client id and secret (the secret never goes to the phone).</summary>
@@ -792,6 +793,16 @@ public sealed class HomeAssistantConfig
     public string? Token { get; set; }
 }
 
+/// <summary>Hermes Agent's OpenAI-compatible API server (Settings › General › Hermes). Off until the user turns it on; the key stays on this computer.</summary>
+public sealed class HermesConfig
+{
+    public bool Enabled { get; set; }
+    public string? Url { get; set; }
+    public string? Key { get; set; }
+    public string? Model { get; set; } = "hermes-agent";
+    public int TimeoutSeconds { get; set; } = 60;
+}
+
 public sealed class PhoneConfig
 {
     /// <summary>The id the phone sends (X-PhoneBox-Device).</summary>
@@ -1219,6 +1230,12 @@ public sealed partial class ConfigStore(string path)
         c.HomeAssistant ??= new();
         c.HomeAssistant.Url = string.IsNullOrWhiteSpace(c.HomeAssistant.Url) ? null : c.HomeAssistant.Url.Trim().TrimEnd('/');
         c.HomeAssistant.Token = string.IsNullOrWhiteSpace(c.HomeAssistant.Token) ? null : c.HomeAssistant.Token.Trim();
+        c.Hermes ??= new();
+        c.Hermes.Url = HermesClient.NormalizeUrl(c.Hermes.Url);
+        c.Hermes.Key = string.IsNullOrWhiteSpace(c.Hermes.Key) ? null : c.Hermes.Key.Trim();
+        c.Hermes.Model = string.IsNullOrWhiteSpace(c.Hermes.Model) ? "hermes-agent" : c.Hermes.Model.Trim();
+        c.Hermes.TimeoutSeconds = Math.Clamp(c.Hermes.TimeoutSeconds, 5, 300);
+        if (c.Hermes.Url is null) c.Hermes.Enabled = false; // nothing to connect to
         c.Console ??= new();
         c.Console.Profiles = (c.Console.Profiles ?? []).Where(p => p is not null).Take(200).ToList(); // more than 30 is refused on save
         var consoleIds = new HashSet<string>();

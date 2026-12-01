@@ -2,6 +2,13 @@
 window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   "ro": {
     "strings": {
+      "s.hermes.enable": "Permite widgetului Hermes Agent să îl întrebe pe Hermes",
+      "s.hermes.hint": "Hermes rulează pe un computer ales de tine (serverul lui API), niciodată pe telefon. Dezactivat până îl activezi și adaugi widgetul. Agentul de pe acest computer trimite un prompt doar când îl atingi în widget; adresa și cheia rămân pe acest computer. În afara rețelei tale folosește https://: http:// trimite cheia și prompturile necriptate. Prompturile și răspunsurile nu sunt înregistrate, iar o atingere nu este niciodată reîncercată.",
+      "s.hermes.warn": "Hermes rulează propriile unelte (terminal, fișiere, web) pentru fiecare prompt, deci indică un profil Hermes limitat la ce accepți.",
+      "s.hermes.key": "Cheie API",
+      "s.hermes.model": "Numele modelului",
+      "s.hermes.timeout": "Renunță după (secunde)",
+      "s.hermes.remove": "Elimină conexiunea",
       "s.llamaswap.title": "Statistici llama-swap",
       "s.llamaswap.hint": "Afișează routerul LLM local pe un widget llama-swap: ce modele sunt încărcate, cererile în curs cu durata lor, cererile și tokenii de astăzi și viteza de generare (oprit implicit). Doar contoarele, numele modelelor și id-ul și durata fiecărei cereri în curs sunt trimise pe telefon — niciodată prompturi, cereri sau răspunsuri. Se trimit și versiunea routerului și ora ultimei cereri.",
       "s.llamaswap.url": "Adresa serverului (gol = oprit)",
@@ -1205,6 +1212,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Nesetat"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Prompturi dintr-o atingere pentru Hermes Agent (se configurează și se activează în Setări › General). Fiecare atingere întreabă o dată; nimic nu rulează în fundal.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Prompturi, câte unul pe linie: „Eticheta butonului=Textul promptului” (promptul este trimis lui Hermes doar când îl atingi)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "Starea conexiunii MQTT și ora ultimului său mesaj, valorile pe care abonamentele tale le pun în valori trimise și, dacă permiți, butoane, comutatoare și glisoare pentru acțiunile setate pe calculator. Brokerul, abonamentele și acțiunile se setează în Setări › General › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Acțiuni de afișat, după ID-urile lor, separate prin virgule (Setări › General › MQTT › Acțiuni)",
@@ -1962,6 +1972,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Playlisturi Plex (niciunul bifat = toate)"
     },
     "panel": {
+      "The computer is not connected": "Computerul nu este conectat",
+      "Hermes did not answer": "Hermes nu a răspuns",
+      "Lost the connection to the computer": "Conexiunea cu computerul s-a pierdut",
+      "Cancelled": "Anulat",
+      "Stopped: you left the page": "Oprit: ai părăsit pagina",
       "Last message": "Ultimul mesaj",
       "Turn on MQTT in Settings › General › MQTT.": "Activează MQTT în Setări › General › MQTT.",
       "Tap again to send": "Atinge din nou pentru a trimite",

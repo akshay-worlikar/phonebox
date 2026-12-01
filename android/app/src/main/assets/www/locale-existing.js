@@ -2,6 +2,13 @@
 window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   "en": {
     "strings": {
+      "s.hermes.enable": "Let the Hermes Agent widget ask Hermes",
+      "s.hermes.hint": "Hermes runs on a computer you choose (its API server), never on the phone. Off until you turn it on and add the widget. The agent on this computer sends a prompt only when you tap it in the widget; the address and key stay on this computer. Use https:// beyond your own network: http:// sends the key and your prompts unencrypted. Prompts and answers are not logged, and a tap is never retried.",
+      "s.hermes.warn": "Hermes runs its own tools (terminal, files, web) for every prompt, so point this at a Hermes profile limited to what you accept.",
+      "s.hermes.key": "API key",
+      "s.hermes.model": "Model name",
+      "s.hermes.timeout": "Give up after (seconds)",
+      "s.hermes.remove": "Remove connection",
       "s.display.weekStart": "First day of the week",
       "s.display.weekStart.monday": "Monday",
       "s.display.weekStart.sunday": "Sunday",
@@ -36,6 +43,13 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   },
   "de": {
     "strings": {
+      "s.hermes.enable": "Das Hermes-Agent-Widget darf Hermes fragen",
+      "s.hermes.hint": "Hermes läuft auf einem Computer deiner Wahl (sein API-Server), nie auf dem Telefon. Aus, bis du es einschaltest und das Widget hinzufügst. Der Agent auf diesem Computer sendet einen Prompt nur, wenn du ihn im Widget antippst; Adresse und Schlüssel bleiben auf diesem Computer. Nutze außerhalb deines eigenen Netzes https://: http:// sendet Schlüssel und Prompts unverschlüsselt. Prompts und Antworten werden nicht protokolliert, und ein Tippen wird nie wiederholt.",
+      "s.hermes.warn": "Hermes führt für jeden Prompt eigene Werkzeuge aus (Terminal, Dateien, Web). Verweise deshalb auf ein Hermes-Profil, das auf das beschränkt ist, was du akzeptierst.",
+      "s.hermes.key": "API-Schlüssel",
+      "s.hermes.model": "Modellname",
+      "s.hermes.timeout": "Aufgeben nach (Sekunden)",
+      "s.hermes.remove": "Verbindung entfernen",
       "s.llamaswap.title": "llama-swap-Statistiken",
       "s.llamaswap.hint": "Zeigt den lokalen LLM-Router auf einem llama-swap-Widget: welche Modelle geladen sind, die laufenden Anfragen mit ihrer Dauer, heutige Anfragen und Token, sowie die Generierungsgeschwindigkeit (standardmäßig deaktiviert). Nur Zähler, Modellnamen sowie die Kennung und Laufzeit jeder laufenden Anfrage werden an das Telefon gesendet — keine Prompts, Anfragen oder Antworten. Auch die Router-Version und der Zeitpunkt der letzten Anfrage werden gesendet.",
       "s.llamaswap.url": "Serveradresse (leer = aus)",
@@ -605,6 +619,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Nicht festgelegt"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Prompts per Fingertipp für deinen Hermes Agent (einrichten und einschalten unter Einstellungen › Allgemein). Jedes Tippen fragt einmal; im Hintergrund läuft nichts.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Prompts, einer pro Zeile: „Schaltflächentext=Prompt-Text“ (der Prompt geht nur an Hermes, wenn du ihn antippst)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "Der Zustand der MQTT-Verbindung und die Zeit ihrer letzten Nachricht, die Werte, die Ihre Abonnements als gepushte Werte ablegen, und, wenn Sie es erlauben, Tasten, Schalter und Schieberegler für die auf dem Computer eingerichteten Aktionen. Broker, Abonnements und Aktionen werden in Einstellungen › Allgemein › MQTT eingerichtet.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Anzuzeigende Aktionen, nach ihren IDs, durch Kommas getrennt (Einstellungen › Allgemein › MQTT › Aktionen)",
@@ -1347,6 +1364,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Plex-Playlists (keine angekreuzt = alle)"
     },
     "panel": {
+      "The computer is not connected": "Der Computer ist nicht verbunden",
+      "Hermes did not answer": "Hermes hat nicht geantwortet",
+      "Lost the connection to the computer": "Verbindung zum Computer verloren",
+      "Cancelled": "Abgebrochen",
+      "Stopped: you left the page": "Gestoppt: Du hast die Seite verlassen",
       "Last message": "Letzte Nachricht",
       "Turn on MQTT in Settings › General › MQTT.": "Schalten Sie MQTT in Einstellungen › Allgemein › MQTT ein.",
       "Tap again to send": "Zum Senden erneut tippen",
@@ -1788,6 +1810,13 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   },
   "fr": {
     "strings": {
+      "s.hermes.enable": "Laisser le widget Hermes Agent interroger Hermes",
+      "s.hermes.hint": "Hermes tourne sur un ordinateur de votre choix (son serveur API), jamais sur le téléphone. Désactivé tant que vous ne l'activez pas et n'ajoutez pas le widget. L'agent de cet ordinateur n'envoie un prompt que lorsque vous le touchez dans le widget ; l'adresse et la clé restent sur cet ordinateur. Utilisez https:// hors de votre réseau : http:// envoie la clé et vos prompts sans chiffrement. Les prompts et les réponses ne sont pas journalisés, et un appui n'est jamais renouvelé.",
+      "s.hermes.warn": "Hermes exécute ses propres outils (terminal, fichiers, web) pour chaque prompt : visez donc un profil Hermes limité à ce que vous acceptez.",
+      "s.hermes.key": "Clé d'API",
+      "s.hermes.model": "Nom du modèle",
+      "s.hermes.timeout": "Abandonner après (secondes)",
+      "s.hermes.remove": "Supprimer la connexion",
       "s.llamaswap.title": "Statistiques llama-swap",
       "s.llamaswap.hint": "Affiche le routeur LLM local dans un widget llama-swap : quels modèles sont chargés, les requêtes en cours avec leur durée, les requêtes et les jetons du jour, et la vitesse de génération (désactivé par défaut). Seuls les compteurs, les noms de modèles, ainsi que l'identifiant et la durée de chaque requête en cours sont envoyés au téléphone — jamais les invites, les requêtes ni les réponses. La version du routeur et l’heure de la dernière requête sont aussi envoyées.",
       "s.llamaswap.url": "Adresse du serveur (vide = désactivé)",
@@ -2357,6 +2386,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Non défini"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Des prompts en un geste pour votre Hermes Agent (à configurer et activer dans Réglages › Général). Chaque appui pose une seule question ; rien ne tourne en arrière-plan.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Prompts, un par ligne : « Libellé du bouton=Texte du prompt » (le prompt n'est envoyé à Hermes que lorsque vous le touchez)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "L'état de la connexion MQTT et l'heure de son dernier message, les valeurs que vos abonnements placent dans les valeurs poussées et, si vous l'autorisez, des boutons, interrupteurs et curseurs pour les actions définies sur l'ordinateur. Le broker, les abonnements et les actions se règlent dans Paramètres › Général › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Actions à afficher, par leurs ID, séparées par des virgules (Paramètres › Général › MQTT › Actions)",
@@ -3099,6 +3131,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Playlists Plex (aucune cochée = toutes)"
     },
     "panel": {
+      "The computer is not connected": "L'ordinateur n'est pas connecté",
+      "Hermes did not answer": "Hermes n'a pas répondu",
+      "Lost the connection to the computer": "Connexion à l'ordinateur perdue",
+      "Cancelled": "Annulé",
+      "Stopped: you left the page": "Arrêté : vous avez quitté la page",
       "Last message": "Dernier message",
       "Turn on MQTT in Settings › General › MQTT.": "Activez MQTT dans Paramètres › Général › MQTT.",
       "Tap again to send": "Appuyez à nouveau pour envoyer",
@@ -3540,6 +3577,13 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   },
   "es": {
     "strings": {
+      "s.hermes.enable": "Dejar que el widget de Hermes Agent consulte a Hermes",
+      "s.hermes.hint": "Hermes se ejecuta en un ordenador que tú eliges (su servidor API), nunca en el teléfono. Desactivado hasta que lo actives y añadas el widget. El agente de este ordenador envía un prompt solo cuando lo tocas en el widget; la dirección y la clave se quedan en este ordenador. Usa https:// fuera de tu propia red: http:// envía la clave y tus prompts sin cifrar. Los prompts y las respuestas no se registran, y un toque nunca se reintenta.",
+      "s.hermes.warn": "Hermes ejecuta sus propias herramientas (terminal, archivos, web) en cada prompt, así que apunta a un perfil de Hermes limitado a lo que aceptas.",
+      "s.hermes.key": "Clave de API",
+      "s.hermes.model": "Nombre del modelo",
+      "s.hermes.timeout": "Rendirse tras (segundos)",
+      "s.hermes.remove": "Quitar la conexión",
       "s.llamaswap.title": "Estadísticas de llama-swap",
       "s.llamaswap.hint": "Muestra el router LLM local en un widget llama-swap: qué modelos están cargados, las peticiones en curso con su tiempo transcurrido, las peticiones y tokens de hoy, y la velocidad de generación (desactivado por defecto). Solo se envían al teléfono contadores, nombres de modelos y la id y el tiempo transcurrido de cada petición en curso — nunca los prompts, peticiones o respuestas. También se envían la versión del router y la hora de la última petición.",
       "s.llamaswap.url": "Dirección del servidor (vacío = desactivado)",
@@ -4109,6 +4153,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Sin definir"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Prompts de un toque para tu Hermes Agent (se configura y activa en Ajustes › General). Cada toque pregunta una vez; nada se ejecuta en segundo plano.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Prompts, uno por línea: «Texto del botón=Texto del prompt» (el prompt solo se envía a Hermes cuando lo tocas)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "El estado de la conexión MQTT y la hora de su último mensaje, los valores que tus suscripciones ponen en valores enviados y, si lo permites, botones, interruptores y deslizadores para las acciones definidas en el equipo. El broker, las suscripciones y las acciones se configuran en Ajustes › General › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Acciones que se muestran, por sus ID, separadas por comas (Ajustes › General › MQTT › Acciones)",
@@ -4851,6 +4898,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Listas de Plex (ninguna marcada = todas)"
     },
     "panel": {
+      "The computer is not connected": "El ordenador no está conectado",
+      "Hermes did not answer": "Hermes no respondió",
+      "Lost the connection to the computer": "Se perdió la conexión con el ordenador",
+      "Cancelled": "Cancelado",
+      "Stopped: you left the page": "Detenido: saliste de la página",
       "Last message": "Último mensaje",
       "Turn on MQTT in Settings › General › MQTT.": "Activa MQTT en Ajustes › General › MQTT.",
       "Tap again to send": "Toca de nuevo para enviar",
@@ -5292,6 +5344,13 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   },
   "it": {
     "strings": {
+      "s.hermes.enable": "Consenti al widget Hermes Agent di interrogare Hermes",
+      "s.hermes.hint": "Hermes gira su un computer a tua scelta (il suo server API), mai sul telefono. Disattivato finché non lo attivi e aggiungi il widget. L'agente su questo computer invia un prompt solo quando lo tocchi nel widget; indirizzo e chiave restano su questo computer. Usa https:// fuori dalla tua rete: http:// invia chiave e prompt non cifrati. Prompt e risposte non vengono registrati e un tocco non viene mai ripetuto.",
+      "s.hermes.warn": "Hermes esegue i propri strumenti (terminale, file, web) a ogni prompt: punta quindi a un profilo Hermes limitato a ciò che accetti.",
+      "s.hermes.key": "Chiave API",
+      "s.hermes.model": "Nome del modello",
+      "s.hermes.timeout": "Rinuncia dopo (secondi)",
+      "s.hermes.remove": "Rimuovi la connessione",
       "s.llamaswap.title": "Statistiche llama-swap",
       "s.llamaswap.hint": "Mostra il router LLM locale in un widget llama-swap: quali modelli sono caricati, le richieste in corso con i relativi tempi, le richieste e i token di oggi, e la velocità di generazione (disattivata di default). Solo i contatori, i nomi dei modelli, nonché l'identificativo e il tempo di ogni richiesta in corso vengono inviati al telefono — mai prompt, richieste o risposte. Vengono inviati anche la versione del router e l’ora dell’ultima richiesta.",
       "s.llamaswap.url": "Indirizzo del server (vuoto = disattivato)",
@@ -5861,6 +5920,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Non impostato"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Prompt con un tocco per il tuo Hermes Agent (si imposta e si attiva in Impostazioni › Generali). Ogni tocco chiede una volta; nulla gira in background.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Prompt, uno per riga: «Etichetta del pulsante=Testo del prompt» (il prompt va a Hermes solo quando lo tocchi)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "Lo stato della connessione MQTT e l'ora del suo ultimo messaggio, i valori che le tue sottoscrizioni mettono nei valori inviati e, se lo consenti, pulsanti, interruttori e cursori per le azioni impostate sul computer. Il broker, le sottoscrizioni e le azioni si impostano in Impostazioni › Generale › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Azioni da mostrare, per ID, separate da virgole (Impostazioni › Generale › MQTT › Azioni)",
@@ -6603,6 +6665,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Playlist Plex (nessuna selezionata = tutte)"
     },
     "panel": {
+      "The computer is not connected": "Il computer non è connesso",
+      "Hermes did not answer": "Hermes non ha risposto",
+      "Lost the connection to the computer": "Connessione al computer persa",
+      "Cancelled": "Annullato",
+      "Stopped: you left the page": "Interrotto: hai lasciato la pagina",
       "Last message": "Ultimo messaggio",
       "Turn on MQTT in Settings › General › MQTT.": "Attiva MQTT in Impostazioni › Generale › MQTT.",
       "Tap again to send": "Tocca di nuovo per inviare",
@@ -7044,6 +7111,13 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   },
   "pt": {
     "strings": {
+      "s.hermes.enable": "Deixar o widget Hermes Agent consultar o Hermes",
+      "s.hermes.hint": "O Hermes corre num computador à sua escolha (o seu servidor API), nunca no telemóvel. Desligado até o ativar e adicionar o widget. O agente neste computador só envia um prompt quando lhe toca no widget; o endereço e a chave ficam neste computador. Use https:// fora da sua rede: http:// envia a chave e os prompts sem cifra. Os prompts e as respostas não são registados e um toque nunca é repetido.",
+      "s.hermes.warn": "O Hermes executa as suas próprias ferramentas (terminal, ficheiros, web) em cada prompt, por isso aponte para um perfil do Hermes limitado ao que aceita.",
+      "s.hermes.key": "Chave da API",
+      "s.hermes.model": "Nome do modelo",
+      "s.hermes.timeout": "Desistir após (segundos)",
+      "s.hermes.remove": "Remover a ligação",
       "s.llamaswap.title": "Estatísticas do llama-swap",
       "s.llamaswap.hint": "Mostra o router LLM local num widget llama-swap: que modelos estão carregados, os pedidos em curso com o seu tempo decorrido, os pedidos e tokens de hoje, e a velocidade de geração (desativado por omissão). Só os contadores, os nomes dos modelos e o identificador e o tempo decorrido de cada pedido em curso são enviados para o telefone — nunca os prompts, pedidos ou respostas. Também são enviados a versão do router e a hora do último pedido.",
       "s.llamaswap.url": "Endereço do servidor (vazio = desativado)",
@@ -7613,6 +7687,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Não definido"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Prompts com um toque para o seu Hermes Agent (configura-se e ativa-se em Definições › Geral). Cada toque pergunta uma vez; nada corre em segundo plano.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Prompts, um por linha: «Texto do botão=Texto do prompt» (o prompt só é enviado ao Hermes quando lhe toca)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "O estado da ligação MQTT e a hora da sua última mensagem, os valores que as suas subscrições colocam em valores enviados e, se o permitir, botões, interruptores e controlos deslizantes para as ações definidas no computador. O broker, as subscrições e as ações definem-se em Definições › Geral › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Ações a mostrar, pelos seus ID, separadas por vírgulas (Definições › Geral › MQTT › Ações)",
@@ -8355,6 +8432,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Listas do Plex (nenhuma marcada = todas)"
     },
     "panel": {
+      "The computer is not connected": "O computador não está ligado",
+      "Hermes did not answer": "O Hermes não respondeu",
+      "Lost the connection to the computer": "Perdeu-se a ligação ao computador",
+      "Cancelled": "Cancelado",
+      "Stopped: you left the page": "Parado: saiu da página",
       "Last message": "Última mensagem",
       "Turn on MQTT in Settings › General › MQTT.": "Ative o MQTT em Definições › Geral › MQTT.",
       "Tap again to send": "Toque de novo para enviar",
@@ -8796,6 +8878,13 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   },
   "pt-BR": {
     "strings": {
+      "s.hermes.enable": "Deixar o widget Hermes Agent consultar o Hermes",
+      "s.hermes.hint": "O Hermes roda em um computador à sua escolha (o servidor de API dele), nunca no celular. Desligado até você ativar e adicionar o widget. O agente neste computador só envia um prompt quando você o toca no widget; o endereço e a chave ficam neste computador. Use https:// fora da sua rede: http:// envia a chave e os prompts sem criptografia. Prompts e respostas não são registrados e um toque nunca é repetido.",
+      "s.hermes.warn": "O Hermes executa as próprias ferramentas (terminal, arquivos, web) a cada prompt, então aponte para um perfil do Hermes limitado ao que você aceita.",
+      "s.hermes.key": "Chave de API",
+      "s.hermes.model": "Nome do modelo",
+      "s.hermes.timeout": "Desistir após (segundos)",
+      "s.hermes.remove": "Remover a conexão",
       "s.llamaswap.title": "Estatísticas do llama-swap",
       "s.llamaswap.hint": "Mostra o router LLM local em um widget llama-swap: quais modelos estão carregados, os pedidos em andamento com o tempo decorrido, os pedidos e tokens de hoje, e a velocidade de geração (desativado por padrão). Apenas contadores, nomes de modelos e o id e o tempo decorrido de cada pedido em andamento são enviados para o telefone — nunca prompts, pedidos ou respostas. Também são enviados a versão do roteador e o horário da última requisição.",
       "s.llamaswap.url": "Endereço do servidor (vazio = desativado)",
@@ -8902,6 +8991,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Não definido"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Prompts de um toque para o seu Hermes Agent (configure e ative em Ajustes › Geral). Cada toque pergunta uma vez; nada roda em segundo plano.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Prompts, um por linha: «Texto do botão=Texto do prompt» (o prompt só é enviado ao Hermes quando você o toca)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "O estado da conexão MQTT e a hora da sua última mensagem, os valores que suas assinaturas colocam em valores enviados e, se você permitir, botões, interruptores e controles deslizantes para as ações definidas no computador. O broker, as assinaturas e as ações são configurados em Configurações › Geral › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Ações a mostrar, pelos seus ID, separadas por vírgulas (Configurações › Geral › MQTT › Ações)",
@@ -8923,6 +9015,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Playlists do Plex (nenhuma marcada = todas)"
     },
     "panel": {
+      "The computer is not connected": "O computador não está conectado",
+      "Hermes did not answer": "O Hermes não respondeu",
+      "Lost the connection to the computer": "A conexão com o computador foi perdida",
+      "Cancelled": "Cancelado",
+      "Stopped: you left the page": "Parado: você saiu da página",
       "Last message": "Última mensagem",
       "Turn on MQTT in Settings › General › MQTT.": "Ative o MQTT em Configurações › Geral › MQTT.",
       "Tap again to send": "Toque de novo para enviar",
@@ -9046,6 +9143,13 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   },
   "nl": {
     "strings": {
+      "s.hermes.enable": "Laat de Hermes Agent-widget Hermes iets vragen",
+      "s.hermes.hint": "Hermes draait op een computer naar keuze (de API-server ervan), nooit op de telefoon. Uit totdat je het aanzet en de widget toevoegt. De agent op deze computer stuurt een prompt alleen als je erop tikt in de widget; adres en sleutel blijven op deze computer. Gebruik https:// buiten je eigen netwerk: http:// verstuurt sleutel en prompts onversleuteld. Prompts en antwoorden worden niet gelogd en een tik wordt nooit herhaald.",
+      "s.hermes.warn": "Hermes gebruikt voor elke prompt zijn eigen tools (terminal, bestanden, web); gebruik dus een Hermes-profiel dat beperkt is tot wat je accepteert.",
+      "s.hermes.key": "API-sleutel",
+      "s.hermes.model": "Modelnaam",
+      "s.hermes.timeout": "Opgeven na (seconden)",
+      "s.hermes.remove": "Verbinding verwijderen",
       "s.llamaswap.title": "llama-swap-statistieken",
       "s.llamaswap.hint": "Toont de lokale LLM-router in een llama-swap-widget: welke modellen geladen zijn, de actieve verzoeken met hun duur, de verzoeken en tokens van vandaag, en de generatiesnelheid (standaard uit). Alleen tellers, modelnamen en de id en de duur van elk actief verzoek worden naar de telefoon gestuurd — nooit prompts, verzoeken of antwoorden. Ook de routerversie en het tijdstip van het laatste verzoek worden verstuurd.",
       "s.llamaswap.url": "Serveradres (leeg = uit)",
@@ -9615,6 +9719,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Niet ingesteld"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Prompts met één tik voor je Hermes Agent (instellen en aanzetten onder Instellingen › Algemeen). Elke tik vraagt één keer; er draait niets op de achtergrond.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Prompts, één per regel: 'Knoptekst=Prompttekst' (de prompt gaat alleen naar Hermes als je erop tikt)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "De toestand van de MQTT-verbinding en het tijdstip van het laatste bericht, de waarden die uw abonnementen in gepushte waarden zetten en, als u het toestaat, knoppen, schakelaars en schuifregelaars voor de acties die op de computer zijn ingesteld. De broker, de abonnementen en de acties stelt u in via Instellingen › Algemeen › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Acties om te tonen, op hun ID, gescheiden door komma's (Instellingen › Algemeen › MQTT › Acties)",
@@ -10357,6 +10464,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Plex-afspeellijsten (geen aangevinkt = alle)"
     },
     "panel": {
+      "The computer is not connected": "De computer is niet verbonden",
+      "Hermes did not answer": "Hermes antwoordde niet",
+      "Lost the connection to the computer": "Verbinding met de computer verbroken",
+      "Cancelled": "Geannuleerd",
+      "Stopped: you left the page": "Gestopt: je hebt de pagina verlaten",
       "Last message": "Laatste bericht",
       "Turn on MQTT in Settings › General › MQTT.": "Zet MQTT aan via Instellingen › Algemeen › MQTT.",
       "Tap again to send": "Tik nogmaals om te versturen",
@@ -10798,6 +10910,13 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   },
   "pl": {
     "strings": {
+      "s.hermes.enable": "Pozwól widżetowi Hermes Agent pytać Hermesa",
+      "s.hermes.hint": "Hermes działa na komputerze, który wybierzesz (jego serwer API), nigdy na telefonie. Wyłączone, dopóki tego nie włączysz i nie dodasz widżetu. Agent na tym komputerze wysyła prompt tylko po jego dotknięciu w widżecie; adres i klucz zostają na tym komputerze. Poza własną siecią używaj https://: http:// wysyła klucz i prompty bez szyfrowania. Prompty i odpowiedzi nie są logowane, a dotknięcie nigdy nie jest ponawiane.",
+      "s.hermes.warn": "Hermes przy każdym prompcie uruchamia własne narzędzia (terminal, pliki, web), więc wskaż profil Hermesa ograniczony do tego, co akceptujesz.",
+      "s.hermes.key": "Klucz API",
+      "s.hermes.model": "Nazwa modelu",
+      "s.hermes.timeout": "Zrezygnuj po (sekundach)",
+      "s.hermes.remove": "Usuń połączenie",
       "s.llamaswap.title": "Statystyki llama-swap",
       "s.llamaswap.hint": "Pokaż lokalny router LLM na widgetzie llama-swap: które modele są załadowane, trwające żądania z czasem trwania, żądania i tokeny z dziś, a także prędkość generowania (domyślnie wyłączone). Na telefon trafiają tylko liczniki, nazwy modeli oraz identyfikator i czas trwania każdego trwającego żądania — nigdy prompty, żądania ani odpowiedzi. Wysyłana jest też wersja routera i czas ostatniego żądania.",
       "s.llamaswap.url": "Adres serwera (puste = wyłączone)",
@@ -11367,6 +11486,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Nie ustawiono"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Prompty jednym dotknięciem dla Twojego Hermes Agent (konfiguracja i włączenie w Ustawienia › Ogólne). Każde dotknięcie pyta raz; nic nie działa w tle.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Prompty, po jednym w wierszu: „Etykieta przycisku=Treść promptu” (prompt trafia do Hermesa tylko po dotknięciu)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "Stan połączenia MQTT i czas ostatniej wiadomości, wartości, które Twoje subskrypcje zapisują jako wartości wysłane, oraz — jeśli na to zezwolisz — przyciski, przełączniki i suwaki dla akcji ustawionych na komputerze. Brokera, subskrypcje i akcje ustawia się w Ustawienia › Ogólne › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Akcje do pokazania, według ich ID, oddzielone przecinkami (Ustawienia › Ogólne › MQTT › Akcje)",
@@ -12109,6 +12231,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Playlisty Plex (żadna zaznaczona = wszystkie)"
     },
     "panel": {
+      "The computer is not connected": "Komputer nie jest połączony",
+      "Hermes did not answer": "Hermes nie odpowiedział",
+      "Lost the connection to the computer": "Utracono połączenie z komputerem",
+      "Cancelled": "Anulowano",
+      "Stopped: you left the page": "Zatrzymano: opuszczono stronę",
       "Last message": "Ostatnia wiadomość",
       "Turn on MQTT in Settings › General › MQTT.": "Włącz MQTT w Ustawienia › Ogólne › MQTT.",
       "Tap again to send": "Dotknij ponownie, aby wysłać",
@@ -12550,6 +12677,13 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   },
   "ru": {
     "strings": {
+      "s.hermes.enable": "Разрешить виджету Hermes Agent обращаться к Hermes",
+      "s.hermes.hint": "Hermes работает на выбранном вами компьютере (его API-сервер), никогда на телефоне. Выключено, пока вы не включите его и не добавите виджет. Агент на этом компьютере отправляет запрос только после нажатия на него в виджете; адрес и ключ остаются на этом компьютере. Вне своей сети используйте https://: http:// передаёт ключ и запросы без шифрования. Запросы и ответы не журналируются, а нажатие никогда не повторяется.",
+      "s.hermes.warn": "Hermes на каждый запрос запускает собственные инструменты (терминал, файлы, веб), поэтому укажите профиль Hermes, ограниченный тем, что вы допускаете.",
+      "s.hermes.key": "Ключ API",
+      "s.hermes.model": "Название модели",
+      "s.hermes.timeout": "Отказаться через (секунд)",
+      "s.hermes.remove": "Удалить подключение",
       "s.llamaswap.title": "Статистика llama-swap",
       "s.llamaswap.hint": "Показывает локальный LLM-роутер на виджете llama-swap: какие модели загружены, текущие запросы с их длительностью, запросы и токены за сегодня, а также скорость генерации (выключено по умолчанию). На телефон отправляются только счётчики, названия моделей, а также идентификатор и длительность каждого текущего запроса — никогда промпты, запросы и ответы. Также отправляются версия роутера и время последнего запроса.",
       "s.llamaswap.url": "Адрес сервера (пусто = выкл.)",
@@ -13119,6 +13253,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Не задано"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Запросы в одно касание для вашего Hermes Agent (настраивается и включается в Настройки › Общие). Каждое нажатие спрашивает один раз; в фоне ничего не работает.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Запросы, по одному в строке: «Подпись кнопки=Текст запроса» (запрос уходит в Hermes только после нажатия)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "Состояние подключения MQTT и время последнего сообщения, значения, которые ваши подписки записывают в присланные значения, и, если вы разрешите, кнопки, переключатели и ползунки для действий, настроенных на компьютере. Брокер, подписки и действия настраиваются в Настройки › Общие › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Показываемые действия по их ID, через запятую (Настройки › Общие › MQTT › Действия)",
@@ -13958,6 +14095,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "this page": "эта страница"
     },
     "panel": {
+      "The computer is not connected": "Компьютер не подключён",
+      "Hermes did not answer": "Hermes не ответил",
+      "Lost the connection to the computer": "Потеряно соединение с компьютером",
+      "Cancelled": "Отменено",
+      "Stopped: you left the page": "Остановлено: вы покинули страницу",
       "Last message": "Последнее сообщение",
       "Turn on MQTT in Settings › General › MQTT.": "Включите MQTT в Настройки › Общие › MQTT.",
       "Tap again to send": "Коснитесь ещё раз, чтобы отправить",
@@ -14422,6 +14564,13 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   },
   "el": {
     "strings": {
+      "s.hermes.enable": "Να επιτρέπεται στο widget Hermes Agent να ρωτά τον Hermes",
+      "s.hermes.hint": "Ο Hermes τρέχει σε υπολογιστή της επιλογής σου (ο διακομιστής API του), ποτέ στο τηλέφωνο. Απενεργοποιημένο μέχρι να το ενεργοποιήσεις και να προσθέσεις το widget. Ο πράκτορας σε αυτόν τον υπολογιστή στέλνει ένα prompt μόνο όταν το πατήσεις στο widget· η διεύθυνση και το κλειδί μένουν σε αυτόν τον υπολογιστή. Εκτός του δικού σου δικτύου χρησιμοποίησε https://: το http:// στέλνει το κλειδί και τα prompt χωρίς κρυπτογράφηση. Τα prompt και οι απαντήσεις δεν καταγράφονται και ένα πάτημα δεν επαναλαμβάνεται ποτέ.",
+      "s.hermes.warn": "Ο Hermes εκτελεί δικά του εργαλεία (τερματικό, αρχεία, διαδίκτυο) για κάθε prompt, γι' αυτό στόχευσε προφίλ Hermes περιορισμένο σε ό,τι αποδέχεσαι.",
+      "s.hermes.key": "Κλειδί API",
+      "s.hermes.model": "Όνομα μοντέλου",
+      "s.hermes.timeout": "Εγκατάλειψη μετά από (δευτερόλεπτα)",
+      "s.hermes.remove": "Αφαίρεση σύνδεσης",
       "s.llamaswap.title": "Στατιστικά llama-swap",
       "s.llamaswap.hint": "Εμφανίζει τον τοπικό δρομολογητή LLM σε ένα widget llama-swap: ποια μοντέλα είναι φορτωμένα, οι αιτήσεις που βρίσκονται εν εξελίξει με τον χρόνο που έχουν πάρει, οι αιτήσεις και τα tokens για σήμερα, και η ταχύτητα παραγωγής (απενεργοποιημένο κατά προεπιλογή). Στο τηλέφωνο αποστέλλονται μόνο μετρητές, ονόματα μοντέλων, και το id και ο χρόνος κάθε ενεργής αίτησης — ποτέ prompts, αιτήσεις ή απαντήσεις. Αποστέλλονται επίσης η έκδοση του δρομολογητή και η ώρα του τελευταίου αιτήματος.",
       "s.llamaswap.url": "Διεύθυνση διακομιστή (κενή = απενεργοποίηση)",
@@ -14525,6 +14674,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Μη ορισμένο"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Prompt με ένα πάτημα για τον Hermes Agent σου (ρύθμιση και ενεργοποίηση στις Ρυθμίσεις › Γενικά). Κάθε πάτημα ρωτά μία φορά· τίποτα δεν τρέχει στο παρασκήνιο.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Prompt, ένα ανά γραμμή: «Ετικέτα κουμπιού=Κείμενο prompt» (το prompt στέλνεται στον Hermes μόνο όταν το πατήσεις)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "Η κατάσταση της σύνδεσης MQTT και η ώρα του τελευταίου μηνύματος, οι τιμές που βάζουν οι εγγραφές σας στις ωθημένες τιμές και, αν το επιτρέψετε, κουμπιά, διακόπτες και ρυθμιστικά για τις ενέργειες που ορίζονται στον υπολογιστή. Ο broker, οι εγγραφές και οι ενέργειες ορίζονται στις Ρυθμίσεις › Γενικά › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Ενέργειες προς εμφάνιση, με τα ID τους, χωρισμένα με κόμματα (Ρυθμίσεις › Γενικά › MQTT › Ενέργειες)",
@@ -14549,6 +14701,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Λίστες Plex (καμία επιλεγμένη = όλες)"
     },
     "panel": {
+      "The computer is not connected": "Ο υπολογιστής δεν είναι συνδεδεμένος",
+      "Hermes did not answer": "Ο Hermes δεν απάντησε",
+      "Lost the connection to the computer": "Χάθηκε η σύνδεση με τον υπολογιστή",
+      "Cancelled": "Ακυρώθηκε",
+      "Stopped: you left the page": "Διακόπηκε: αφήσατε τη σελίδα",
       "Last message": "Τελευταίο μήνυμα",
       "Turn on MQTT in Settings › General › MQTT.": "Ενεργοποιήστε το MQTT στις Ρυθμίσεις › Γενικά › MQTT.",
       "Tap again to send": "Πατήστε ξανά για αποστολή",
@@ -14990,6 +15147,13 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   },
   "vi": {
     "strings": {
+      "s.hermes.enable": "Cho phép widget Hermes Agent hỏi Hermes",
+      "s.hermes.hint": "Hermes chạy trên máy tính bạn chọn (máy chủ API của nó), không bao giờ chạy trên điện thoại. Tắt cho đến khi bạn bật và thêm widget. Agent trên máy tính này chỉ gửi prompt khi bạn chạm vào nó trong widget; địa chỉ và khóa ở lại máy tính này. Ngoài mạng của bạn hãy dùng https://: http:// gửi khóa và prompt không mã hóa. Prompt và câu trả lời không được ghi nhật ký, và một lần chạm không bao giờ được thử lại.",
+      "s.hermes.warn": "Hermes chạy các công cụ riêng (terminal, tệp, web) cho mọi prompt, nên hãy trỏ tới hồ sơ Hermes bị giới hạn ở những gì bạn chấp nhận.",
+      "s.hermes.key": "Khóa API",
+      "s.hermes.model": "Tên mô hình",
+      "s.hermes.timeout": "Bỏ cuộc sau (giây)",
+      "s.hermes.remove": "Gỡ kết nối",
       "s.llamaswap.title": "Thống kê llama-swap",
       "s.llamaswap.hint": "Hiển thị bộ định tuyến LLM cục bộ trên widget llama-swap: mô hình nào đang tải, các yêu cầu đang chạy kèm thời gian đã chạy, yêu cầu và token hôm nay, cùng tốc độ sinh (tắt theo mặc định). Chỉ bộ đếm, tên mô hình, cùng id và thời gian của mỗi yêu cầu đang chạy được gửi lên điện thoại — không bao giờ gửi prompt, yêu cầu hay phản hồi. Phiên bản bộ định tuyến và thời điểm yêu cầu cuối cùng cũng được gửi.",
       "s.llamaswap.url": "Địa chỉ máy chủ (trống = tắt)",
@@ -15093,6 +15257,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Chưa đặt"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Prompt một chạm cho Hermes Agent của bạn (thiết lập và bật trong Cài đặt › Chung). Mỗi lần chạm hỏi một lần; không có gì chạy nền.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Prompt, mỗi dòng một cái: 'Nhãn nút=Nội dung prompt' (prompt chỉ được gửi tới Hermes khi bạn chạm vào)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "Trạng thái kết nối MQTT và thời điểm của tin nhắn cuối cùng, các giá trị mà các đăng ký của bạn đưa vào giá trị được đẩy và, nếu bạn cho phép, các nút, công tắc và thanh trượt cho các hành động đặt trên máy tính. Broker, các đăng ký và hành động được đặt trong Cài đặt › Chung › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Hành động hiển thị, theo ID, cách nhau bằng dấu phẩy (Cài đặt › Chung › MQTT › Hành động)",
@@ -15117,6 +15284,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Danh sách phát Plex (không chọn = tất cả)"
     },
     "panel": {
+      "The computer is not connected": "Máy tính chưa được kết nối",
+      "Hermes did not answer": "Hermes không trả lời",
+      "Lost the connection to the computer": "Mất kết nối với máy tính",
+      "Cancelled": "Đã hủy",
+      "Stopped: you left the page": "Đã dừng: bạn đã rời khỏi trang",
       "Last message": "Tin nhắn cuối",
       "Turn on MQTT in Settings › General › MQTT.": "Bật MQTT trong Cài đặt › Chung › MQTT.",
       "Tap again to send": "Chạm lại để gửi",
@@ -15558,6 +15730,13 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   },
   "zh": {
     "strings": {
+      "s.hermes.enable": "允许 Hermes Agent 小组件询问 Hermes",
+      "s.hermes.hint": "Hermes 运行在你选择的电脑上(其 API 服务器),绝不在手机上。在你开启并添加小组件之前保持关闭。这台电脑上的代理只在你在小组件中点按提示词时才发送它;地址和密钥留在这台电脑上。在自己的网络之外请使用 https://:http:// 会不加密地发送密钥和提示词。提示词和回答不会写入日志,点按也绝不会自动重试。",
+      "s.hermes.warn": "Hermes 对每个提示词都会运行它自己的工具(终端、文件、网页),因此请指向一个仅限于你可接受范围的 Hermes 配置。",
+      "s.hermes.key": "API 密钥",
+      "s.hermes.model": "模型名称",
+      "s.hermes.timeout": "放弃等待(秒)",
+      "s.hermes.remove": "移除连接",
       "s.llamaswap.title": "llama-swap 统计",
       "s.llamaswap.hint": "在 llama-swap 小组件上显示本地 LLM 路由器：当前加载的模型、进行中的请求及其已用时间、今日的请求数和 token 数，以及生成速度（默认关闭）。只有计数器、模型名称以及每个进行中请求的 id 和已用时间会发送到手机——绝不发送提示词、请求或响应。 还会发送路由器版本和最后一次请求的时间。",
       "s.llamaswap.url": "服务器地址（留空 = 关闭）",
@@ -16127,6 +16306,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "未设置"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "为你的 Hermes Agent 提供一键提示词(在“设置”>“常规”中设置并开启)。每次点按只询问一次;后台不运行任何东西。",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "提示词,每行一个:“按钮标签=提示词文本”(提示词只在你点按时才发送给 Hermes)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "MQTT 连接的状态和最后一条消息的时间、你的订阅放进推送值中的值，以及（如果你允许）用于电脑上所设操作的按钮、开关和滑块。broker、订阅和操作在 设置 › 常规 › MQTT 中设置。",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "要显示的操作，按 ID，用逗号分隔（设置 › 常规 › MQTT › 操作）",
@@ -16869,6 +17051,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Plex 播放列表（未勾选 = 全部）"
     },
     "panel": {
+      "The computer is not connected": "电脑未连接",
+      "Hermes did not answer": "Hermes 没有回答",
+      "Lost the connection to the computer": "与电脑的连接已断开",
+      "Cancelled": "已取消",
+      "Stopped: you left the page": "已停止:你离开了此页面",
       "Last message": "最后一条消息",
       "Turn on MQTT in Settings › General › MQTT.": "请在 设置 › 常规 › MQTT 中开启 MQTT。",
       "Tap again to send": "再点一次以发送",

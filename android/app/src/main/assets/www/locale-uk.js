@@ -2,6 +2,13 @@
 window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   "uk": {
     "strings": {
+      "s.hermes.enable": "Дозволити віджету Hermes Agent звертатися до Hermes",
+      "s.hermes.hint": "Hermes працює на обраному вами комп'ютері (його API-сервер), ніколи на телефоні. Вимкнено, доки ви не ввімкнете його й не додасте віджет. Агент на цьому комп'ютері надсилає запит лише після дотику до нього у віджеті; адреса й ключ залишаються на цьому комп'ютері. Поза власною мережею користуйтеся https://: http:// передає ключ і запити без шифрування. Запити та відповіді не журналюються, а дотик ніколи не повторюється.",
+      "s.hermes.warn": "Hermes на кожен запит запускає власні інструменти (термінал, файли, веб), тому вкажіть профіль Hermes, обмежений тим, що ви допускаєте.",
+      "s.hermes.key": "Ключ API",
+      "s.hermes.model": "Назва моделі",
+      "s.hermes.timeout": "Відмовитися через (секунд)",
+      "s.hermes.remove": "Видалити підключення",
       "s.llamaswap.title": "Статистика llama-swap",
       "s.llamaswap.hint": "Показує локальний LLM-роутер на віджето llama-swap: які моделі завантажено, поточні запити з їхнім часом, запити й токени за сьогодні, і швидкість генерації (вимкнено за замовчуванням). На телефон надсилаються лише лічильники, назви моделей, а також ідентифікатор і час кожного поточного запиту — ніколи промпти, запити чи відповіді. Також надсилаються версія маршрутизатора й час останнього запиту.",
       "s.llamaswap.url": "Адреса сервера (порожньо = вимкнено)",
@@ -1210,6 +1217,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Не задано"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Запити в один дотик для вашого Hermes Agent (налаштовується й вмикається в Налаштування › Загальні). Кожен дотик питає один раз; у фоні нічого не працює.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Запити, по одному в рядку: «Підпис кнопки=Текст запиту» (запит надсилається в Hermes лише після дотику)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "Стан підключення MQTT і час останнього повідомлення, значення, які ваші підписки записують у надіслані значення, і, якщо ви дозволите, кнопки, перемикачі й повзунки для дій, налаштованих на комп'ютері. Брокер, підписки й дії налаштовуються в Налаштування › Загальні › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Дії для показу за їхніми ID, через кому (Налаштування › Загальні › MQTT › Дії)",
@@ -1967,6 +1977,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Плейлисти Plex (нічого не позначено = усі)"
     },
     "panel": {
+      "The computer is not connected": "Комп'ютер не підключено",
+      "Hermes did not answer": "Hermes не відповів",
+      "Lost the connection to the computer": "З'єднання з комп'ютером втрачено",
+      "Cancelled": "Скасовано",
+      "Stopped: you left the page": "Зупинено: ви залишили сторінку",
       "Last message": "Останнє повідомлення",
       "Turn on MQTT in Settings › General › MQTT.": "Увімкніть MQTT у Налаштування › Загальні › MQTT.",
       "Tap again to send": "Торкніться ще раз, щоб надіслати",

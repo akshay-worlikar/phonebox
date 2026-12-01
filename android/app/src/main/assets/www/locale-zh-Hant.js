@@ -2,6 +2,13 @@
 window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   "zh-Hant": {
     "strings": {
+      "s.hermes.enable": "允許 Hermes Agent 小工具詢問 Hermes",
+      "s.hermes.hint": "Hermes 在你選擇的電腦上執行(其 API 伺服器),絕不在手機上。在你開啟並加入小工具之前保持關閉。這台電腦上的代理程式只有在你於小工具中點按提示詞時才會傳送;位址和金鑰留在這台電腦上。在自己的網路之外請使用 https://:http:// 會未加密地傳送金鑰和提示詞。提示詞和回答不會寫入記錄,點按也絕不會自動重試。",
+      "s.hermes.warn": "Hermes 對每個提示詞都會執行它自己的工具(終端機、檔案、網頁),因此請指向一個僅限於你可接受範圍的 Hermes 設定檔。",
+      "s.hermes.key": "API 金鑰",
+      "s.hermes.model": "模型名稱",
+      "s.hermes.timeout": "放棄等待(秒)",
+      "s.hermes.remove": "移除連線",
       "s.llamaswap.title": "llama-swap 統計",
       "s.llamaswap.hint": "在 llama-swap 小工具上顯示本地 LLM 路由器：目前載入的模型、進行中的請求及其已用時間、今日的請求數和 token 數，以及生成速度（預設關閉）。只有計數器、模型名稱以及每個進行中請求的 id 和已用時間會傳送到手機——絕不傳送提示詞、請求或回應。 也會傳送路由器版本和最後一次請求的時間。",
       "s.llamaswap.url": "伺服器位址（留空 = 關閉）",
@@ -1210,6 +1217,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "未設定"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "為你的 Hermes Agent 提供一鍵提示詞(在「設定」>「一般」中設定並開啟)。每次點按只詢問一次;背景不執行任何東西。",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "提示詞,每行一個:「按鈕標籤=提示詞文字」(提示詞只在你點按時才傳送給 Hermes)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "MQTT 連線的狀態和最後一則訊息的時間、你的訂閱放進推送值中的值，以及（如果你允許）用於電腦上所設動作的按鈕、開關和滑桿。broker、訂閱和動作在 設定 › 一般 › MQTT 中設定。",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "要顯示的動作，依 ID，以逗號分隔（設定 › 一般 › MQTT › 動作）",
@@ -1967,6 +1977,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Plex 播放清單（未勾選 = 全部）"
     },
     "panel": {
+      "The computer is not connected": "電腦未連線",
+      "Hermes did not answer": "Hermes 沒有回答",
+      "Lost the connection to the computer": "與電腦的連線已中斷",
+      "Cancelled": "已取消",
+      "Stopped: you left the page": "已停止:你離開了此頁面",
       "Last message": "最後一則訊息",
       "Turn on MQTT in Settings › General › MQTT.": "請在 設定 › 一般 › MQTT 中開啟 MQTT。",
       "Tap again to send": "再點一次以傳送",

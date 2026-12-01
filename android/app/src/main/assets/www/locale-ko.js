@@ -2,6 +2,13 @@
 window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   "ko": {
     "strings": {
+      "s.hermes.enable": "Hermes Agent 위젯이 Hermes에 질문하도록 허용",
+      "s.hermes.hint": "Hermes는 직접 고른 컴퓨터(해당 API 서버)에서 실행되며, 휴대폰에서는 절대 실행되지 않습니다. 켜고 위젯을 추가하기 전까지는 꺼져 있습니다. 이 컴퓨터의 에이전트는 위젯에서 프롬프트를 탭할 때만 전송하며, 주소와 키는 이 컴퓨터에 남습니다. 자기 네트워크 밖에서는 https://를 사용하세요. http://는 키와 프롬프트를 암호화하지 않고 보냅니다. 프롬프트와 답변은 기록되지 않으며, 한 번의 탭은 자동으로 다시 시도되지 않습니다.",
+      "s.hermes.warn": "Hermes는 프롬프트마다 자체 도구(터미널, 파일, 웹)를 실행하므로, 허용할 수 있는 범위로 제한한 Hermes 프로필을 지정하세요.",
+      "s.hermes.key": "API 키",
+      "s.hermes.model": "모델 이름",
+      "s.hermes.timeout": "포기까지 시간(초)",
+      "s.hermes.remove": "연결 제거",
       "s.llamaswap.title": "llama-swap 통계",
       "s.llamaswap.hint": "로컬 LLM 라우터를 llama-swap 위젯에 표시합니다: 로드된 모델, 경과 시간을 가진 진행 중인 요청, 오늘의 요청 및 토큰 수, 생성 속도 (기본값: 꺼짐). 카운터, 모델 이름, 진행 중인 요청의 id와 경과 시간만 전화로 전송되며 프롬프트, 요청, 응답은 전송되지 않습니다. 라우터 버전과 마지막 요청 시간도 전송됩니다.",
       "s.llamaswap.url": "서버 주소 (비어 있음 = 꺼짐)",
@@ -1210,6 +1217,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "설정 안 됨"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Hermes Agent용 원탭 프롬프트(설정 › 일반에서 설정하고 켭니다). 탭할 때마다 한 번만 묻고, 백그라운드에서는 아무것도 실행되지 않습니다.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "프롬프트, 한 줄에 하나: '버튼 이름=프롬프트 내용'(프롬프트는 탭할 때만 Hermes로 전송됩니다)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "MQTT 연결 상태와 마지막 메시지 시간, 구독이 푸시 값에 넣은 값, 그리고 허용하면 컴퓨터에서 설정한 동작을 위한 버튼, 토글, 슬라이더를 보여 줍니다. 브로커, 구독, 동작은 설정 › 일반 › MQTT에서 설정합니다.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "표시할 동작, ID로, 쉼표로 구분 (설정 › 일반 › MQTT › 동작)",
@@ -1967,6 +1977,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Plex 재생목록 (선택 안 함 = 전체)"
     },
     "panel": {
+      "The computer is not connected": "컴퓨터에 연결되어 있지 않습니다",
+      "Hermes did not answer": "Hermes가 응답하지 않았습니다",
+      "Lost the connection to the computer": "컴퓨터와의 연결이 끊어졌습니다",
+      "Cancelled": "취소됨",
+      "Stopped: you left the page": "중지됨: 페이지를 떠났습니다",
       "Last message": "마지막 메시지",
       "Turn on MQTT in Settings › General › MQTT.": "설정 › 일반 › MQTT에서 MQTT를 켜세요.",
       "Tap again to send": "보내려면 다시 탭하세요",

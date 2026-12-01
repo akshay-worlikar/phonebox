@@ -2,6 +2,13 @@
 window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
   "cs": {
     "strings": {
+      "s.hermes.enable": "Nechat widget Hermes Agent dotazovat se Hermese",
+      "s.hermes.hint": "Hermes běží na počítači, který si vyberete (jeho API server), nikdy na telefonu. Vypnuto, dokud to nezapnete a nepřidáte widget. Agent na tomto počítači odešle prompt jen tehdy, když na něj ve widgetu klepnete; adresa a klíč zůstávají na tomto počítači. Mimo vlastní síť používejte https://: http:// posílá klíč i prompty nešifrovaně. Prompty a odpovědi se nezaznamenávají a klepnutí se nikdy neopakuje.",
+      "s.hermes.warn": "Hermes pro každý prompt spouští vlastní nástroje (terminál, soubory, web), proto zadejte profil Hermese omezený na to, co přijímáte.",
+      "s.hermes.key": "Klíč API",
+      "s.hermes.model": "Název modelu",
+      "s.hermes.timeout": "Vzdát se po (sekundách)",
+      "s.hermes.remove": "Odebrat připojení",
       "s.llamaswap.title": "Statistiky llama-swap",
       "s.llamaswap.hint": "Zobrazí lokální LLM router na widgetu llama-swap: které modely jsou načteny, běžící požadavky s jejich dobou, požadavky a tokeny za dnešek, a rychlost generování (výchozí: vypnuto). Na telefon se posílají pouze počítadla, rychlost generování, názvy modelů a identifikátor a délka každého běžícího požadavku — nikdy prompty, požadavky ani odpovědi. Odesílá se také verze routeru a čas posledního požadavku.",
       "s.llamaswap.url": "Adresa serveru (prázdné = vypnuto)",
@@ -1210,6 +1217,9 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "s.idx.unset": "Nenastaveno"
     },
     "catalog": {
+      "Hermes Agent": "Hermes Agent",
+      "One-tap prompts for your Hermes Agent (set up and turned on in Settings › General). Each tap asks once; nothing runs in the background.": "Prompty jedním klepnutím pro váš Hermes Agent (nastavte a zapněte v Nastavení › Obecné). Každé klepnutí se zeptá jednou; na pozadí nic neběží.",
+      "Prompts, one per line: 'Button label=Prompt text' (the prompt is sent to Hermes only when you tap it)": "Prompty, jeden na řádek: „Popisek tlačítka=Text promptu“ (prompt se Hermesovi odešle, jen když na něj klepnete)",
       "MQTT": "MQTT",
       "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "Stav připojení MQTT a čas poslední zprávy, hodnoty, které vaše odběry ukládají do odeslaných hodnot, a pokud to povolíte, tlačítka, přepínače a posuvníky pro akce nastavené v počítači. Broker, odběry a akce se nastavují v Nastavení › Obecné › MQTT.",
       "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "Akce k zobrazení, podle jejich ID, oddělené čárkami (Nastavení › Obecné › MQTT › Akce)",
@@ -1967,6 +1977,11 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Plex playlists (none ticked = all)": "Playlisty Plex (nic nezaškrtnuto = všechny)"
     },
     "panel": {
+      "The computer is not connected": "Počítač není připojen",
+      "Hermes did not answer": "Hermes neodpověděl",
+      "Lost the connection to the computer": "Spojení s počítačem se ztratilo",
+      "Cancelled": "Zrušeno",
+      "Stopped: you left the page": "Zastaveno: opustili jste stránku",
       "Last message": "Poslední zpráva",
       "Turn on MQTT in Settings › General › MQTT.": "Zapněte MQTT v Nastavení › Obecné › MQTT.",
       "Tap again to send": "Klepněte znovu pro odeslání",
